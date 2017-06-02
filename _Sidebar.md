@@ -1,4 +1,4 @@
->**Explicação do Framework**
+>**Explicação do Projeto**
 >> [Framework](https://github.com/GabrielDViana/IsCoolParser/wiki/Framework)
 
 >**Diagrama de Classe**
