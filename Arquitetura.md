@@ -1,8 +1,10 @@
 Data|Versão|Descrição|Autor
------|------|---------|-------
+-----|------|---------|-------|
 23/06/2017|1.0|Criação do documento|Stefania Bezerra|
 23/06/2017|1.1|Descrição da Arquitetura|Stefânia Bezerra|
-23/06/2017|1.1|Deescrição do estilo arquitetural e do tipo de framework|Lucas Rufino|
+23/06/2017|1.2|Deescrição do estilo arquitetural e do tipo de framework|Lucas Rufino|
+
+-----------
 
 ## Estilo Arquitetural
 
