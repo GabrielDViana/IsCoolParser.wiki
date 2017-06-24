@@ -6,3 +6,5 @@
 
 >**Padrões de Projeto**
 >> [Strategy](https://github.com/GabrielDViana/IsCoolParser/wiki/Strategy)
+
+>> [Facade](https://github.com/GabrielDViana/IsCoolParser/wiki/Facade)
