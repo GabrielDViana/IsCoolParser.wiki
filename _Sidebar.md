@@ -3,3 +3,6 @@
 
 >**Diagrama de Classe**
 >> [Diagrama de Classe](https://github.com/GabrielDViana/IsCoolParser/wiki/Diagrama-de-Classe)
+
+>**Padrões de Projeto**
+>> [Strategy](https://github.com/GabrielDViana/IsCoolParser/wiki/Strategy)
